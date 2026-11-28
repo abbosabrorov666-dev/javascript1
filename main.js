@@ -1,15 +1,10 @@
-var username = "admin";
-var password = "12345678";
-var age = "18";
-var username1 = prompt("Your username");
-var password1 = prompt("Your password");
-var age = prompt("Your age");
-if (username == username1 && password == password1) {
-  console.log("Welcome to system");
-  if (age >= 19) {
+var suz = prompt("so'z");
+if (suz) {
+  var suz1 = suz[0];
+  var suz2 = suz.slice(1);
+  if (suz1 === suz1.toLocaleUpperCase()) {
+    console.log(suz1.toLocaleLowerCase() + suz2);
   } else {
-    console.log("You are too young");
+    console.log(suz1.toLocaleUpperCase() + suz2);
   }
-} else {
-  console.log("Wrong login or password");
 }
